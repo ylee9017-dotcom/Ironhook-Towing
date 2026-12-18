@@ -1,0 +1,206 @@
+@import "tailwindcss";
+
+@theme {
+  --color-safety-yellow: #FFC400;
+  --color-jet-black: #0A0A0A;
+  --color-charcoal: #1A1B1E;
+  --color-steel-gray: #2B2D31;
+  --color-mid-gray: #6B6F76;
+  --color-light-gray: #D9DCE0;
+  --color-off-white: #F4F5F6;
+  --color-pure-white: #FFFFFF;
+
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Manrope", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --safety-yellow: #FFC400;
+  --jet-black: #0A0A0A;
+  --charcoal: #1A1B1E;
+  --steel-gray: #2B2D31;
+  --mid-gray: #6B6F76;
+  --light-gray: #D9DCE0;
+  --off-white: #F4F5F6;
+  --pure-white: #FFFFFF;
+}
+
+html {
+  font-family: var(--font-body);
+  scroll-behavior: smooth;
+  background-color: var(--off-white);
+  color: var(--jet-black);
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-body);
+  margin: 0;
+  overflow-x: clip;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature 1: Diagonal Hazard-Stripe Patterns (Safety Yellow & Jet Black only) */
+.hazard-stripe {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #FFC400,
+    #FFC400 12px,
+    #0A0A0A 12px,
+    #0A0A0A 24px
+  );
+}
+
+.hazard-stripe-fine {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #FFC400,
+    #FFC400 6px,
+    #0A0A0A 6px,
+    #0A0A0A 12px
+  );
+}
+
+.hazard-corner {
+  position: relative;
+}
+.hazard-corner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 28px;
+  height: 28px;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #FFC400,
+    #FFC400 4px,
+    #0A0A0A 4px,
+    #0A0A0A 8px
+  );
+  clip-path: polygon(0 0, 100% 0, 100% 100%);
+  pointer-events: none;
+}
+
+/* Signature 2: Dashed Road-Line Divider */
+.road-line-divider {
+  height: 4px;
+  width: 100%;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #FFC400 0,
+    #FFC400 32px,
+    transparent 32px,
+    transparent 56px
+  );
+}
+
+.road-line-dark {
+  height: 3px;
+  width: 100%;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #2B2D31 0,
+    #2B2D31 28px,
+    transparent 28px,
+    transparent 50px
+  );
+}
+
+/* Signature 3: Road-Sign Badge Geometry */
+.road-sign-diamond {
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.road-sign-shield {
+  clip-path: polygon(0 0, 100% 0, 100% 78%, 50% 100%, 0 78%);
+}
+
+/* Signature 4: Bento Card Hover Lift + Safety Yellow Edge Glow */
+.bento-card {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bento-card:hover {
+  transform: translateY(-4px);
+  border-color: #FFC400;
+  box-shadow: 0 0 0 1px #FFC400, 0 14px 28px -12px rgba(255, 196, 0, 0.35);
+}
+
+.bento-card-light {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bento-card-light:hover {
+  transform: translateY(-4px);
+  border-color: #0A0A0A;
+  box-shadow: 0 0 0 2px #FFC400, 0 16px 28px -14px rgba(10, 10, 10, 0.25);
+}
+
+/* Signature 5: Pulsing Live Dispatch Beacon (explicitly requested) */
+@keyframes dispatch-beacon {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.85);
+    opacity: 0;
+  }
+}
+
+.dispatch-beacon-ring {
+  animation: dispatch-beacon 1.9s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Signature 6: Angled Section Edges */
+.angle-bottom {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 2.5vw), 0 100%);
+}
+
+.angle-top {
+  clip-path: polygon(0 2.5vw, 100% 0, 100% 100%, 0 100%);
+}
+
+.angle-both {
+  clip-path: polygon(0 2vw, 100% 0, 100% calc(100% - 2vw), 0 100%);
+}
+
+/* Dispatch grid texture for map-style hero */
+.dispatch-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Focus states for WCAG AA keyboard accessibility */
+:focus-visible {
+  outline: 3px solid #FFC400;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .dispatch-beacon-ring {
+    animation: none;
+  }
+  .bento-card,
+  .bento-card-light {
+    transition: none;
+  }
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Ironhook Towing XML Sitemap — Columbus, OH Metro -->
+  <url><loc>https://ironhooktowing.com/</loc><priority>1.0</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/about/</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/services/</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/emergency-towing/</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/flatbed-towing/</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/heavy-duty-towing/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/long-distance-towing/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/motorcycle-towing/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/accident-recovery-winching/</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/roadside-assistance/</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/jump-start-battery-service/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/flat-tire-change/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/lockout-service/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/fuel-delivery/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/fleet-commercial-towing/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/service-areas/</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/towing-city-1/</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/towing-city-2/</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/towing-city-3/</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/towing-prices/</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/how-it-works/</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/faq/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/reviews/</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/blog/</loc><priority>0.7</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://ironhooktowing.com/contact/</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+</urlset>

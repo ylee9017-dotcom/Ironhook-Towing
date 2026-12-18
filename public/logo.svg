@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Ironhook Towing logo">
+  <!-- Heavy-duty octagonal road-sign shield -->
+  <polygon
+    points="19,3 45,3 61,19 61,45 45,61 19,61 3,45 3,19"
+    fill="#FFC400"
+    stroke="#0A0A0A"
+    stroke-width="3"
+    stroke-linejoin="miter"
+  />
+  <!-- Inner jet-black frame border -->
+  <polygon
+    points="21,8 43,8 56,21 56,43 43,56 21,56 8,43 8,21"
+    fill="none"
+    stroke="#0A0A0A"
+    stroke-width="2"
+  />
+  <!-- Forged J-hook recovery emblem -->
+  <g fill="#0A0A0A">
+    <!-- Top clevis eye / winch shackle mount -->
+    <circle cx="32" cy="18" r="5" />
+    <circle cx="32" cy="18" r="2.2" fill="#FFC400" />
+    <!-- Vertical forged shank -->
+    <rect x="29" y="21" width="6" height="15" />
+    <!-- Safety latch bar -->
+    <polygon points="34,27 42.5,33 41,35.5 32.5,29.5" />
+    <!-- Curved heavy-duty hook bend -->
+    <path d="M29 33 C29 44, 46 44, 46 33 L41 33 C41 38.5, 34 38.5, 34 33 Z" />
+    <!-- Sharp hook point -->
+    <polygon points="46,33 43.5,27.5 39.8,33" />
+    <!-- Bottom diagonal anchor slash accent -->
+    <rect x="18" y="47" width="28" height="3.2" />
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "[BUSINESS NAME] — 24/7 Towing & Roadside Assistance",
+  "description": "24/7 emergency towing, flatbed transport, heavy-duty recovery, and roadside assistance serving [CITY, STATE], [CITY 2], [CITY 3], and [CITY 4].",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
