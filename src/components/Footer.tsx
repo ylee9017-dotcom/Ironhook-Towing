@@ -198,6 +198,7 @@ export function Footer({ onNavigate, onOpenLegal }: FooterProps) {
               Terms of Service
             </button>
           </div>
+          <a href="https://vorqiva.gardentiger1.chatgpt.site/" target="_blank" rel="noopener noreferrer" className="text-xs text-[#D9DCE0] hover:text-[#FFC400] underline">Website by VORQIVA</a>
         </div>
       </div>
     </footer>
